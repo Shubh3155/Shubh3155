@@ -118,7 +118,7 @@ A field log of what I build, how often I ship, and which languages show up acros
 </details>
 
 <!-- SNAKE:START -->
-<details>
+<details open>
 <summary><strong>A year of contributions, in motion</strong></summary>
 <br />
 <picture>
