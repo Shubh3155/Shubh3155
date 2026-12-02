@@ -91,68 +91,34 @@ I'm **Shubham**, an Instrumentation & Control Engineering student at **Netaji Su
 
 ## GitHub observatory
 
-<p align="center"><sub>A living snapshot of the code, contributions, and consistency behind the projects.</sub></p>
+A field log of what I build, how often I ship, and which languages show up across my repositories.
+
+### Contribution activity
 
 <p align="center">
-  <img width="59%" src="./assets/stats.svg" alt="GitHub stats: stars, commits, pull requests, issues, contributions, reviews, discussions and merged pull requests" />
-  <img width="39%" src="./assets/languages.svg" alt="Most used languages by repository code size" />
+  <img width="100%" src="./assets/activity.svg" alt="Graph of my recent GitHub contributions" />
 </p>
 
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com/?user=Shubh3155&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=A78BFA" alt="Total contributions, current streak, and longest contribution streak" />
-</p>
+### Profile at a glance
 
 <p align="center">
-  <img width="100%" src="./assets/activity.svg" alt="Recent GitHub contribution activity graph" />
+  <img width="59%" src="./assets/stats.svg" alt="GitHub totals for contributions, commits, pull requests, issues, reviews, discussions, and stars" />
+  <img width="39%" src="./assets/languages.svg" alt="Languages ranked by repository code size" />
 </p>
+
+**Explore the work** · [Browse my repositories](https://github.com/Shubh3155?tab=repositories) · [See FluentIQ on GitHub](https://github.com/Shubh3155/Fluentiq)
 
 <details>
-<summary><strong>Explore more · contribution history, language breakdowns & commit timing</strong></summary>
-
+<summary><strong>Contribution streaks and commit timing</strong></summary>
 <br />
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shubh3155&theme=tokyonight" alt="Contribution history and profile details" />
+  <img width="62%" src="https://streak-stats.demolab.com/?user=Shubh3155&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=A78BFA&amp;fire=67E8F9&amp;currStreakLabel=A78BFA" alt="Total contributions, current streak, and longest streak" />
+  <img width="36%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Shubh3155&amp;theme=tokyonight&amp;utcOffset=5.5" alt="Commits by time of day in Indian Standard Time" />
 </p>
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shubh3155&theme=tokyonight" alt="Repositories by language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Shubh3155&theme=tokyonight" alt="Commits by language" />
-</p>
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shubh3155&theme=tokyonight" alt="Summary of repositories, stars, commits, issues and pull requests" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Shubh3155&theme=tokyonight&utcOffset=5.5" alt="Commit distribution by hour in Indian Standard Time, UTC plus 5:30" />
-</p>
-
-</details>
-
-<details>
-<summary><strong>Trophy cabinet · community-generated milestones</strong></summary>
-
-<br />
-<p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Shubh3155&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=4" alt="Community-generated GitHub trophies for activity and milestones" />
-</p>
-
-</details>
-
-<details>
-<summary><strong>Project pulse · FluentIQ repository stats</strong></summary>
-
-<br />
-<p align="center">
-  <a href="https://github.com/Shubh3155/Fluentiq"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shubh3155&repo=Fluentiq&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=67e8f9&text_color=c9d1d9" alt="FluentIQ repository card" /></a>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/github/stars/Shubh3155/Fluentiq?style=flat&color=a78bfa&labelColor=161b22" alt="FluentIQ stars" />
-  <img src="https://img.shields.io/github/forks/Shubh3155/Fluentiq?style=flat&color=67e8f9&labelColor=161b22" alt="FluentIQ forks" />
-  <img src="https://img.shields.io/github/issues/Shubh3155/Fluentiq?style=flat&color=a78bfa&labelColor=161b22" alt="FluentIQ open issues" />
-  <img src="https://img.shields.io/github/issues-pr/Shubh3155/Fluentiq?style=flat&color=67e8f9&labelColor=161b22" alt="FluentIQ open pull requests" />
-  <img src="https://img.shields.io/github/last-commit/Shubh3155/Fluentiq?style=flat&color=a78bfa&labelColor=161b22" alt="FluentIQ last commit" />
-</p>
-
 </details>
 
 <!-- SNAKE:START -->
-<details open>
+<details>
 <summary><strong>A year of contributions, in motion</strong></summary>
 <br />
 <picture>
@@ -162,8 +128,6 @@ I'm **Shubham**, an Instrumentation & Control Engineering student at **Netaji Su
 </picture>
 </details>
 <!-- SNAKE:END -->
-
-<p align="center"><sub>Cards reflect the data available to each provider and may refresh at different times. Language distribution describes repository code, not proficiency; commit timing is not time spent coding.</sub></p>
 
 ## Research notebook
 
