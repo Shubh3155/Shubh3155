@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Shubham Khatri&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  : 1001, Total PRs: 31, Total PRs Merged: 28, Merged PRs Percentage: 90.32, Total PRs Reviewed: 0, Total Issues: 0, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  : 1005, Total PRs: 31, Total PRs Merged: 28, Merged PRs Percentage: 90.32, Total PRs Reviewed: 0, Total Issues: 0, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 200.18727095871978;
+        stroke-dashoffset: 200.12932260330308;
       }
     }
   
