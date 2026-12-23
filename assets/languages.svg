@@ -140,7 +140,7 @@
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
           stroke-dashoffset="0"
-          size="81.5065936267104"
+          size="81.50411338365923"
           data-testid="lang-donut"
         />
       </g>
@@ -154,8 +154,8 @@
           stroke="#DA5B0B"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="409.6968252108833"
-          size="9.30201987057501"
+          stroke-dashoffset="409.6843581495254"
+          size="9.301736810406265"
           data-testid="lang-donut"
         />
       </g>
@@ -169,8 +169,8 @@
           stroke="#3178c6"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="456.4538768731949"
-          size="6.729403695370917"
+          stroke-dashoffset="456.43998699624234"
+          size="6.729198919830543"
           data-testid="lang-donut"
         />
       </g>
@@ -184,8 +184,8 @@
           stroke="#f34b7d"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="490.2795492130625"
-          size="1.4674445355192447"
+          stroke-dashoffset="490.26463002197676"
+          size="1.4704428780475085"
           data-testid="lang-donut"
         />
       </g>
@@ -199,8 +199,8 @@
           stroke="#663399"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="497.6557299688029"
-          size="0.5445459630695316"
+          stroke-dashoffset="497.65588209109274"
+          size="0.5445293925531985"
           data-testid="lang-donut"
         />
       </g>
@@ -214,8 +214,8 @@
           stroke="#f1e05a"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="500.3929165241969"
-          size="0.16988282725812123"
+          stroke-dashoffset="500.3929853539869"
+          size="0.1698776577290921"
           data-testid="lang-donut"
         />
       </g>
@@ -229,8 +229,8 @@
           stroke="#DA3434"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="501.24684075153317"
-          size="0.1433084497224252"
+          stroke-dashoffset="501.2468835964361"
+          size="0.1433040888508591"
           data-testid="lang-donut"
         />
       </g>
@@ -244,8 +244,8 @@
           stroke="#89e051"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="501.96718758808566"
-          size="0.13680103177435646"
+          stroke-dashoffset="501.96720851285727"
+          size="0.13679686892331147"
           data-testid="lang-donut"
         />
       </g>
@@ -258,7 +258,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 81.51%
+        Python 81.50%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
